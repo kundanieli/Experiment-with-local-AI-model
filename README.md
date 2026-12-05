@@ -41,6 +41,37 @@ Prompts used:
 
 <img width="1232" height="646" alt="image" src="https://github.com/user-attachments/assets/828fed4b-60d2-44ed-a689-b8753415fc32" />
 
+Conclusions
+
+Suitable for (based on my tests):
+
+Short to medium English text about well-known topics (the Lake Balaton overview was correct).
+Very simple code snippets (the "add two numbers" function ran correctly).
+Fast local experimentation: about 135 tokens/s generation speed, with very consistent results (standard deviation ~1%).
+Offline use, since everything runs on my own machine without any cloud service.
+
+Not suitable for:
+
+Hungarian. The model produced incoherent answers to a simple Hungarian prompt, and the output hit the 400-token cap without finishing. Hungarian is not among the officially supported languages of Llama 3.2.
+
+Not tested, so no claims made:
+
+Arithmetic and multi-step reasoning.
+Hallucination on obscure or non-existent topics.
+Complex code, long documents and following exact formatting instructions (e.g. a precise word count).
+Other non-English languages.
+
+Trade-off between speed and quality:
+
+Speed was nearly the same for all prompts (132-136 tokens/s), even when the answer was useless. Generation speed says nothing about answer quality, so both always need to be measured separately.
+A 1B model is very fast and cheap to run, but its language coverage is narrow. For anything beyond simple English tasks, a larger model (e.g. llama3.2:3b) is the next thing to test.
+
+Problems I ran into:
+
+My first measurements were unreliable: a short sample, and cached prompt tokens inflated the prompt eval rate. I redid them with fixed settings (temperature 0, seed 42), /clear before each run, a warm-up run and 5 measured runs.
+pip install was blocked by Ubuntu's "externally managed environment" protection, so I measured manually with ollama run --verbose instead of using a script.
+The Hungarian prompt gave incoherent answers, so only 2 runs were measured for it.
+
 
 
 
