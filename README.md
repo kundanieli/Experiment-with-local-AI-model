@@ -28,17 +28,20 @@ quantization:        Q8_0
 Method:
 1. Model already loaded in memory (load duration of a few milliseconds), so model loading time does not distort the results.
 2. Speed is taken from the "eval rate" line, which measures generation only.
-3. Prompt (identical for every run): "Write a 300-word overview of Lake Balaton."
 4. Settings: temperature 0, seed 42, max 400 tokens, so every run generates the same text.
 5. Context cleared with /clear before each run.
 6. 5 measured runs. 
-7. Averages calculated:
+7. Averages calculated
 
-<img width="1230" height="138" alt="Screenshot from 2026-12-05 19-00-56" src="https://github.com/user-attachments/assets/246f6c4d-c21b-407e-9cb8-a1cca7b70bfb" />
+Prompts used:
 
-Observations:
-Generation speed was stable at about 135 tokens/s (range 134-138, standard deviation ~1.5, roughly 1%).
-With temperature 0 and a fixed seed, all five runs generated exactly 325 tokens, confirming the runs were repeatable and directly comparable.
-The answer ended naturally before the 400-token cap, so the cap did not affect the results.
+1. "Write a 300-word overview of Lake Balaton."	  >>> Long English text generation: produced an ok essay, factually correct
+2. "Write a python code that adds 2 numbers"	    >>> Short code generation: the code works
+3. "Adj meg egy szimpla palacsinta receptet"	    >>> Hungarian-language prompt (simple pancake recipe): incoherent answers
+
+<img width="1232" height="646" alt="image" src="https://github.com/user-attachments/assets/828fed4b-60d2-44ed-a689-b8753415fc32" />
+
+
+
 
 
