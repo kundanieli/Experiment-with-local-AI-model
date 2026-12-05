@@ -27,7 +27,15 @@ quantization:        Q8_0
 
 Method:
 Model already loaded in memory (load duration of a few milliseconds), so model loading time does not distort the results.
-Speed is taken from the eval rate line, which measures generation only.
-The prompt eval rate is not reported: within a continuing chat session most of the prompt is served from the cache, so the figure is based on only a few new tokens and is not reliable.
-Each run used a prompt that produces a long answer, so the sample is large enough to be meaningful.
+Speed is taken from the "eval rate" line, which measures generation only.
+Prompt (identical for every run): "Write a 300-word overview of Lake Balaton."
+Settings: temperature 0, seed 42, max 400 tokens, so every run generates the same text.
+Context cleared with /clear before each run.
+1 warm-up run (discarded) + 5 measured runs. Averages calculated in the spreadsheet.
+
+# Observations
+Generation speed was stable at about 135 tokens/s (range 134-138, standard deviation ~1.5, roughly 1%).
+With temperature 0 and a fixed seed, all five runs generated exactly 325 tokens, confirming the runs were repeatable and directly comparable.
+The answer ended naturally before the 400-token cap, so the cap did not affect the results.
+
 
