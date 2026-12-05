@@ -26,13 +26,13 @@ quantization:        Q8_0
 # Performance
 
 Method:
-Model already loaded in memory (load duration of a few milliseconds), so model loading time does not distort the results.
-Speed is taken from the "eval rate" line, which measures generation only.
-Prompt (identical for every run): "Write a 300-word overview of Lake Balaton."
-Settings: temperature 0, seed 42, max 400 tokens, so every run generates the same text.
-Context cleared with /clear before each run.
-5 measured runs. 
-Averages calculated:
+  Model already loaded in memory (load duration of a few milliseconds), so model loading time does not distort the results.
+  Speed is taken from the "eval rate" line, which measures generation only.
+  Prompt (identical for every run): "Write a 300-word overview of Lake Balaton."
+  Settings: temperature 0, seed 42, max 400 tokens, so every run generates the same text.
+  Context cleared with /clear before each run.
+  5 measured runs. 
+  Averages calculated:
 
 <img width="1230" height="138" alt="Screenshot from 2026-12-05 19-00-56" src="https://github.com/user-attachments/assets/246f6c4d-c21b-407e-9cb8-a1cca7b70bfb" />
 
