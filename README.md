@@ -1,23 +1,18 @@
-# Tapasztalatok a "llama3.2:1b" 1 milliárd paraméteres AI modell lokális futtatásáról
+13450HX
 
-1. Modell: llama3.2:1b
-2. PC: NVIDIA GeForce RTX 5060, 16 GB DDR5 RAM, Intel Core i5 13450-HX
+# Running a Local LLM with Ollama (llama3.2:1b)
 
+A small experiment in running an open-weight language model locally with Ollama, measuring its generation speed, and evaluating the quality of its answers.
 
-Tapasztalatok: 
+# Goal
+Run a small LLM on my own machine, without any cloud service.
+Measure its performance (tokens per second) in a reproducible way.
+Find out what a 1B-parameter model is good at, and where it falls short.
 
-a modell tökéletes szimpla és gyors python scriptelésre, helyesírási hibákkal is megérti a user kérését, gyorsan generál használható kódot
+# Environment
 
-1. Működő Tic-Tac-Toe játékot generált első próbálkozásra
-
-Script: >>> write a python script that makes a tic tak toe
-
-total duration:       4.700698513s
-load duration:        2.827861ms
-prompt eval count:    224 token(s)
-prompt eval cached:   204 token(s)
-prompt eval duration: 29.298ms
-prompt eval rate:     682.64 tokens/s
-eval count:           616 token(s)
-eval duration:        4.663088s
-eval rate:            132.10 tokens/s
+CPU: Intel CORE i5-13450HX
+RAM: 16 GB DDR5
+GPU / VRAM: NVIDIA GeForce RTX 5060 Laptop GPU / 8 GB VRAM
+OS: Linux Mint 22.3 x86_64
+Ollama version: 0.40.19
