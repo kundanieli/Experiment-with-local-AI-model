@@ -36,9 +36,9 @@ Method:
 
 <img width="1230" height="138" alt="Screenshot from 2026-12-05 19-00-56" src="https://github.com/user-attachments/assets/246f6c4d-c21b-407e-9cb8-a1cca7b70bfb" />
 
-# Observations
+Observations:
 Generation speed was stable at about 135 tokens/s (range 134-138, standard deviation ~1.5, roughly 1%).
 With temperature 0 and a fixed seed, all five runs generated exactly 325 tokens, confirming the runs were repeatable and directly comparable.
-The answer ended naturally before the 400-token cap, so the cap did not affect the results.k
+The answer ended naturally before the 400-token cap, so the cap did not affect the results.
 
 
